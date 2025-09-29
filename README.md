@@ -127,7 +127,7 @@ INFO[0000] Hello Info    key0=value0 key1=value1
 
 ## 🔹 7. 🔔 Hook
 
-Hook bisa digunakan untuk aksi tambahan ketika log tertentu muncul (misalnya kirim notifikasi/email).
+Hook bisa digunakan untuk aksi tambahan ketika log tertentu muncul (misalnya kirim notifikasi/email). Di trigger sebelum log tertentu di eksekusi
 
 ```go
 type SampleHook struct{}
